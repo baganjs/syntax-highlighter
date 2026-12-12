@@ -23,13 +23,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/baganjs/bagan-shiki.git"
+    "url": "git+https://github.com/baganjs/syntax-highlighter.git"
   },
   "keywords": [],
   "bugs": {
-    "url": "https://github.com/baganjs/bagan-shiki/issues"
+    "url": "https://github.com/baganjs/syntax-highlighter/issues"
   },
-  "homepage": "https://github.com/baganjs/bagan-shiki#readme",
+  "homepage": "https://github.com/baganjs/syntax-highlighter#readme",
   "devDependencies": {
     "@bagandev/types": "^1.0.0",
     "@types/node": "^26.6.12",
