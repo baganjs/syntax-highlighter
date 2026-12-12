@@ -5,7 +5,8 @@ const highlighterCss: SitePlugin = {
   fn(site) {
     return (liquid) => {
       liquid.registerTag("highlighter_css", () => {
-        return `:root{
+        return `<style>
+        :root{
   --width-max: 1280px;
   --font-mono: "Geist Mono", "Consolas", "Monaco", monospace;
 }
@@ -165,7 +166,8 @@ div.bagan_code > pre {
   -moz-hyphens: none;
   -ms-hyphens: none;
   hyphens: none;
-}`;
+}
+</style>`;
       });
     };
   },
@@ -176,7 +178,8 @@ const highlighterCopy: SitePlugin = {
   fn(site) {
     return (liquid) => {
       liquid.registerTag("highlighter_copy", () => {
-        return `function fallbackCopy(text) {
+        return `<script>
+        function fallbackCopy(text) {
           const textarea = $.document.createElement("textarea");
           textarea.value = text;
           textarea.setAttribute("readonly", "");
@@ -230,8 +233,8 @@ const highlighterCopy: SitePlugin = {
             });
           });
         }
-        codeBlockCopy();  
-        `;
+        codeBlockCopy();
+      </script>`;
       });
     };
   },
